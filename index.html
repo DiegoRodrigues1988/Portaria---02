@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Tela de Login -->
+    <div id="login-screen" class="screen active">
+        <h1 class="title">Sistema de Portaria</h1>
+        <div class="login-box">
+            <input type="text" id="username" placeholder="Usuário">
+            <input type="password" id="password" placeholder="Senha">
+            <button onclick="login()">Entrar</button>
+            <p id="login-error" class="error"></p>
+        </div>
+    </div>
+
+    <!-- Tela Principal -->
+    <div id="main-screen" class="screen">
+        <header>
+            <h2>Bem-vindo à Portaria</h2>
+            <button onclick="logout()">Sair</button>
+        </header>
+
+        <div class="tabs">
+            <button onclick="showTab('visitantes')">Visitantes</button>
+            <button onclick="showTab('encomendas')">Encomendas</button>
+            <button onclick="showTab('veiculos')">Veículos</button>
+        </div>
+
+        <!-- Visitantes -->
+        <div id="visitantes" class="tab-content active">
+            <h3>Registro de Visitantes</h3>
+            <input type="text" id="visitanteNome" placeholder="Nome do visitante">
+            <select id="visitanteStatus">
+                <option value="Entrada">Entrada</option>
+                <option value="Saída">Saída</option>
+            </select>
+            <button onclick="registrarVisitante()">Registrar</button>
+            <ul id="listaVisitantes"></ul>
+        </div>
+
+        <!-- Encomendas -->
+        <div id="encomendas" class="tab-content">
+            <h3>Registro de Encomendas</h3>
+            <input type="text" id="encomendaDesc" placeholder="Descrição da encomenda">
+            <button onclick="registrarEncomenda()">Registrar</button>
+            <ul id="listaEncomendas"></ul>
+        </div>
+
+        <!-- Veículos -->
+        <div id="veiculos" class="tab-content">
+            <h3>Registro de Veículos</h3>
+            <input type="text" id="marca" placeholder="Marca">
+            <input type="text" id="modelo" placeholder="Modelo">
+            <input type="text" id="placa" placeholder="Placa">
+            <input type="text" id="cor" placeholder="Cor">
+            <button onclick="registrarVeiculo()">Registrar</button>
+            <ul id="listaVeiculos"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

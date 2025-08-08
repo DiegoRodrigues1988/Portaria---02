@@ -1,0 +1,135 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #0a0f24;
+    color: #fff;
+}
+
+.title {
+    color: gold;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.screen {
+    display: none;
+    padding: 20px;
+}
+
+.screen.active {
+    display: block;
+}
+
+.login-box {
+    background: #111;
+    max-width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid red;
+    box-shadow: 0 0 15px gold;
+}
+
+.login-box input {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+    background: #222;
+    border: none;
+    border-bottom: 2px solid gold;
+    color: white;
+}
+
+.login-box button {
+    background: darkred;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: red;
+}
+
+.error {
+    color: red;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: black;
+    padding: 10px;
+    border-bottom: 2px solid gold;
+}
+
+.tabs {
+    margin: 15px 0;
+    text-align: center;
+}
+
+.tabs button {
+    background: #111;
+    color: white;
+    border: 1px solid gold;
+    padding: 10px 20px;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tabs button:hover {
+    background: darkred;
+}
+
+.tab-content {
+    display: none;
+    padding: 20px;
+    background: #111;
+    border: 1px solid gold;
+    border-radius: 8px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+input {
+    margin: 5px;
+    padding: 8px;
+    border: none;
+    border-bottom: 2px solid red;
+    background: #222;
+    color: white;
+}
+
+button {
+    background: darkblue;
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: blue;
+}
+
+ul {
+    margin-top: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #222;
+    padding: 8px;
+    margin: 5px 0;
+    border-left: 4px solid gold;
+}
